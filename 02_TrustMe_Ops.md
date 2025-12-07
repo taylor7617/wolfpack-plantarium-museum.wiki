@@ -1,10 +1,4 @@
-
----
-
-## `02_TrustMe_Ops.md`
-
-```markdown
-# TRUSTME — Flight Ops Manual (Internal)
+02_TrustME — Flight Ops Manual (Internal)
 
 > “GI is identity. GI is rank. GI is access.”
 
