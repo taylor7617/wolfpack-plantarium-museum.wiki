@@ -1,24 +1,24 @@
 > “No one enters without GI. No world activates without Ledger entry.”
 
-The **Ledger** is the sovereign record for the Wolfpack Planetarium.
+The **Ledger** is the sovereign record of the Wolfpack Planetarium.
 
 It tracks:
 
 - Who owns which world
-- When worlds went active
-- What changes were made
-- How responsibility transfers over time
+- When worlds became active
+- What changed, and why
+- How responsibility moves over time
 
-The **Flight Papers** are the documents that prove this motion:
+**Flight Papers** are the documents that prove this motion:  
 **Scan Proof → Motion Proof → Custody Proof**.
 
 ---
 
 ## 1. Purpose of the Ledger
 
-The Ledger exists so the Planetarium can answer, for any world:
+The Ledger exists so the Planetarium can always answer, for any world:
 
-1. Who owns this world? (GI)
+1. Who owns this world? (**GI**)
 2. When did it become active?
 3. What is this world supposed to do?
 4. Who changed it last, and why?
@@ -26,15 +26,15 @@ The Ledger exists so the Planetarium can answer, for any world:
 
 It is **not**:
 
-- A marketing list
-- A CRM
-- A casual contact sheet
+- A marketing list  
+- A CRM  
+- A casual contact sheet  
 
-It is:
+It **is**:
 
-- A **command log**
-- A **sovereignty record**
-- A **digital deployment journal**
+- A **command log**  
+- A **sovereignty record**  
+- A **digital deployment journal**  
 
 ---
 
@@ -47,8 +47,7 @@ From the Planetarium UI:
    - GI requirement
    - Basic rules
    - That the Ledger is a permanent record.
-3. If they continue, their email client opens a pre-filled message to HQ, for example:
-   - `taylor@theflightlinehq.com`
+3. If they continue, their email client opens a **pre-filled message** to HQ (e.g. `taylor@theflightlinehq.com`).
 
 Suggested template:
 
