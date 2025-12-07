@@ -1,31 +1,33 @@
-# 01 — FLIGHT PLAN (TECHNICAL BLUEPRINT)
+# FLIGHT PLAN — Wolfpack Planetarium System Blueprint
 
-This page is for engineers, devs, and future maintainers of the Wolfpack Planetarium Museum.
+> “This repository is not code. It’s a navigation instrument for a digital civilization.”
 
-The Planetarium is not a website.
-It is a planet-scale operating grid.
+The Wolfpack Planetarium is the first militarized digital planetarium on Earth.
 
 It runs on:
 
-- **GI (Google Identification)** — email as identity, rank, and responsibility.
-- **MyMaps corridors** — each WORLD has its own operational globe.
-- **DSX circulation** — value, motion, and access credits.
-- **Outernet access windows** — ENTERNET gateways such as WORLD 002.
-- **Ledger-based sovereignty** — Flight Papers instead of logins.
+- **GI (Google Identification)** — every operator = 1 GI
+- **MyMaps Corridors** — every world = 1 custom map
+- **DSX Circulation** — economic motion around those maps
+- **Outernet Windows** — access points like WORLD 002 (NETTOPIA gate)
+- **Ledger-Based Sovereignty** — Flight Papers and persistent records
+- **Military Flight Doctrine** — battalion, squadron, division structure
+
+This document is the **technical blueprint** for engineers, devs, and future maintainers.
 
 ---
 
-## 1. World Object Structure
+## 1. World Data Model
 
-All worlds are stored as simple JSON objects:
+Every world is represented as a JSON-like object in the front-end script:
 
 ```js
 {
-  id: 2,
-  name: "Googol Globe 2/HZ",
-  gi: "qrfcodeveterans@gmail.com",
-  status: "enternet", // or: active, clearSky, plate
-  note: "Access Outernet from the FlightLine — primary Memphis DC ENTERNET gate into NETTOPIA.",
-  url: "https://taylor7617.github.io/flightline-memphisdc/#proof-stack",
-  openDate: "Jan 2026" // optional, mainly for Clear Sky & plates
+  id: 1,
+  name: "Googol Globe 1/HZ",
+  gi: "keithdtaylorsr1@gmail.com",
+  status: "active",        // active | secret | inactive | enternet
+  note: "Primary architect globe and Memphis DC anchor.",
+  url: "https://www.google.com/maps/d/view?mid=...",
+  openDate: "Jan 2026"     // only used for secret/inactive worlds
 }
