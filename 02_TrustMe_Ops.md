@@ -1,122 +1,204 @@
 
 ---
 
-### Page 2 — `02_TrustMe_Ops`
-
-**Title:** `02_TrustMe_Ops`
+## `02_TrustMe_Ops.md`
 
 ```markdown
-# 02 — TRUSTME (FLIGHT OPS)
+# TRUSTME — Flight Ops Manual (Internal)
 
-This page is for internal operators only:
-Architect, Lieutenants, Captains, and E.co support.
+> “GI is identity. GI is rank. GI is access.”
 
-Operate under chain-of-command discipline.
+This section is for **operators only**:
+
+- Architect
+- Lieutenants
+- Captains
+- E.co Support Wings
+- AI-76 DC Overseers
+
+Civilians and visitors should read **BELIEVEME — Flightline** instead.
 
 ---
 
 ## 1. GI Discipline
 
-Rules:
+Every operator must maintain:
 
-- One GI (Google email) per operator.
-- One primary WORLD per GI.
-- One clear responsibility per WORLD.
+1. **One GI email**  
+   - Your Google Account used for My Maps.
+2. **One primary world**  
+   - At least one world where you hold clear responsibility.
+3. **One clear role**  
+   - Architect / Flight Crew / Captain / E.co support.
 
-**GI is identity.**  
-**GI is rank.**  
-**GI is access.**
+GI is not just an email. It is:
 
-No GI, no authority.  
-No ledger entry, no activation.
+- Your **passport** into the Planetarium.
+- Your **rank** inside the command structure.
+- Your **signature** inside the Ledger.
+
+If GI changes, update:
+
+- `worlds` data
+- Ledger / Flight Papers
+- MyMaps ownership/sharing
 
 ---
 
-## 2. Sector Hierarchy
+## 2. Command Sectors & Roles
 
-**17th Flightline Battalion (WORLD 001–016)**  
-- Architect solo operations.  
-- Builds baseline corridors, towers, runways, and Outernet gates.
+### 2.1 17th Flightline Battalion — Worlds 001–016
 
-**7th Skyline Squadron (WORLD 017–032)**  
-- Lieutenants / Flight Crew.  
-- Clear Sky sectors with scheduled opening windows.
+**Role:** Architect solo ops
 
-**AI-76 DC Division Command (WORLD 033–108)**  
-- Captains + E.co support wings.  
-- Splits into:
-  - ATC — Alpha Troop Company
-  - BTC — Bravo Troop Company
-  - CTC — Charlie Troop Company
-  - DTC — Delta Troop Company
-  - E.co — Echo Company (Overt Ops A–D + Covert Ops A–D)
+- Builds the initial airport of worlds:
+  - Architect globes
+  - Closed-loop theaters
+  - Fisherman corridors
+  - Tower grids
+- Sets the **standard** for map quality, note style, and DSX thinking.
+
+### 2.2 7th Skyline Squadron — Worlds 017–032
+
+**Role:** Lieutenants / Flight Crew
+
+- Operate Clear Sky globes.
+- Each world has a future open date (2026–2027).
+- Responsibilities:
+  - Prepare map corridors
+  - Maintain readiness
+  - Align with Architect doctrine
+  - Hold until AI-76 DC expands into plates.
+
+### 2.3 AI-76 DC Division Command — Worlds 033–100
+
+**Role:** Captains + The Division (E.co)
+
+- AI-76 DC = **7th Aerospace + 6th Infrastructure**.
+- This is the **growth band**:
+  - ATC / BTC / CTC / DTC companies
+  - E.co overt & covert support wings (S1–S8 style)
+
+Plates 033–100 represent:
+
+- Future DSX corridors
+- City-level grid expansion
+- International routes
+- Digital real estate lanes
 
 ---
 
 ## 3. World Activation Rules
 
-A WORLD transitions to **Active** when:
+A world is considered **Active** when:
 
-1. **GI owner is verified** (via Ledger / Flight Paper).
-2. **Map corridors exist** (not a blank globe).
-3. **Sector command (Architect / AI-76 DC) signs off**.
-4. **MyMap is shareable**:
-   - Anyone with the link
-   - Viewer access
+1. **GI owner is verified**
+   - The GI matches world metadata.
+2. **Map corridors are operational**
+   - Basic layers exist (at minimum):
+     - Entry / Gate layer
+     - Primary corridor layer
+     - Tower / node layer
+3. **Division Command sign-off**
+   - Architect or AI-76 DC acknowledges:
+     - “World 0XX is ready for public or controlled use.”
 
-Clear Sky worlds may be **configured** before activation but are not promoted to Active until the criteria above are met.
+Once Active:
 
----
-
-## 4. Captain Deployment (WORLD 033–108)
-
-Captains are assigned to worlds via Troop Companies:
-
-- ATC — Alpha Troop Company
-- BTC — Bravo Troop Company
-- CTC — Charlie Troop Company
-- DTC — Delta Troop Company
-- E.co — Echo Company Support
-
-Each Captain must:
-
-- Build corridors that are understandable at Ground, Taxi, and Runway levels.
-- Maintain both:
-  - Public readiness (what a visitor sees),
-  - Covert readiness (what only operators see).
-- Keep **GI + world mapping** in sync with the Ledger.
+- `status` = `"active"`
+- `url` points to **/view** MyMaps link
+- Visitors can open via **Open Globe Window**
 
 ---
 
-## 5. AI-76 DC Protocol
+## 4. Captain Deployment (Worlds 033–100)
 
-**AI-76 DC** =  
-7th Aerospace + 6th Infrastructure → 17th Division Command.
+Captains operate under Troop Companies:
 
-AI-76 DC monitors:
+- **ATC** — Alpha Troop Company
+- **BTC** — Bravo Troop Company
+- **CTC** — Charlie Troop Company
+- **DTC** — Delta Troop Company
 
-- Map validation  
-- Corridor integrity  
-- Tower signal health  
-- Expansion feasibility  
-- Outernet routing  
-- DSX readiness
+Each company oversees an assigned subset of plates.
 
-AI is not the “pilot.”  
-AI is the **Mission Traffic Processor (MTP)** making sure all worlds connect correctly.
+### 4.1 Captain Responsibilities
+
+Captains must:
+
+- Build maps that:
+  - Reflect city / regional / global corridors
+  - Connect to DSX packs and economic flow
+- Keep the public face clear:
+  - Simple to interpret
+  - No sensitive intel exposed
+- Maintain dual-readiness:
+  - **Overt ops**: visible corridors, public layers
+  - **Covert ops**: internal notes, AI signals, private layers
+
+Any new world activation must be logged in the **Ledger** via Flight Papers.
 
 ---
 
-## 6. Operator Checklist (Daily)
+## 5. E.co — The Division Support Wings
 
-1. Confirm **no 403** on Active worlds.
-2. Confirm ENTERNET gate (WORLD 002) loads NETTOPIA Proof Stack.
-3. Spot-check one Clear Sky world for upcoming opening.
-4. Review ledger inbox for new GI entries.
-5. If a world is ready for activation:
-   - Update status in `worlds.js`.
-   - Push via feature branch → PR → squash & merge.
-   - Log in Flight Papers (Ledger).
+**The Division (E.co)** adds 8 support wings:
 
-This page is the internal discipline layer.
-The Planetarium will only scale if operators obey it.
+- **Overt ops:** E1–E4
+- **Covert ops:** E5–E8
+
+These wings:
+
+- Support ATC / BTC / CTC / DTC
+- Maintain:
+  - Training grids
+  - Simulation maps
+  - AI-signal monitoring
+  - Emergency reroute plans
+
+No E.co plate is opened without:
+
+- Clear owner GI
+- Clear mission description
+- AI-76 DC acknowledgment
+
+---
+
+## 6. AI-76 DC Protocol
+
+AI-76 DC watches over:
+
+- **Map validation** — structure, layers, legends
+- **Corridor integrity** — no broken routes, no dead ends
+- **Tower signal health** — nodes make sense, not noisy
+- **Expansion feasibility** — worlds expand in a controlled pattern
+- **Outernet routing** — how ENTERNET gates and plates connect
+- **DSX readiness** — can this world support economic flows
+
+If AI flags an issue:
+
+- World may be frozen, reverted to `secret` or `inactive`
+- Notes must be updated to explain what failed
+- A new Flight Paper entry documents the correction
+
+---
+
+## 7. Operator Checklist
+
+Before activating or modifying a world:
+
+1. Confirm **GI ownership**.
+2. Check **MyMaps permission** = “Anyone with link can view”.
+3. Confirm `url` uses `/view`.
+4. Update:
+   - `note` to reflect the world’s purpose.
+   - `openDate` if Clear Sky / plate timing changes.
+5. Log the change in **Flight Papers** (Ledger page).
+6. If needed, coordinate with:
+   - Architect (for doctrine alignment)
+   - AI-76 DC (for division-wide implications)
+
+Operations run on **trust + discipline**.  
+The Planetarium is only as strong as the GI who maintain it.
+
+---
